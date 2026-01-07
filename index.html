@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grind&squeeze</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- <header>
+        <nav>
+            <div class="logo">Zest<span>&Sip</span></div>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Menu</a></li>
+                <li><a href="#">Our Story</a></li>
+                <li><a href="#" class="btn-nav">Order Now</a></li>
+            </ul>
+        </nav>
+    </header> -->
+    <section class="hero">
+        <div class="hero-content">
+            
+            <h1>Nature’s Goodness in <br><span>Every Sip.</span></h1>
+            <p>100% Organic, Cold-Pressed, and delivered to your doorstep.</p>
+            <a href="#menu" class="btn-main">View Menu</a>
+        </div>
+    </section>
+
+<div class="phone-container">
+    <h2 style="text-align: center;">Select a base fruit</h2>
+    
+    <div class="cup-container" id="cup">
+        <div id="layer-Kiwi" class="juice-layer" style="background: var(--kiwi);"></div>
+        <div id="layer-Orange" class="juice-layer" style="background: var(--orange);"></div>
+        <div id="layer-Apple" class="juice-layer" style="background: var(--apple);"></div>
+        <div id="layer-Pineapple" class="juice-layer" style="background: var(--pineapple);"></div>
+    </div>
+
+    <div class="price-tag">Total: Rs <span id="total">0</span></div>
+
+    <div class="controls">
+        <button class="fruit-btn" onclick="toggleJuice('Kiwi')"><span>🥝</span> Kiwi</button>
+        <button class="fruit-btn" onclick="toggleJuice('Orange')"><span>🍊</span> Orange</button>
+        <button class="fruit-btn" onclick="toggleJuice('Apple')"><span>🍎</span> Apple</button>
+        <button class="fruit-btn" onclick="toggleJuice('Pineapple')"><span>🍍</span> Pineapple</button>
+    </div>
+
+    <p style="text-align: center; color: #888; font-size: 12px;">Base price 80 Rs </p>
+    
+    <button class="checkout-btn" onclick="checkout()">Next</button>
+</div>
+<div class="grid">
+    <div class="card" style=" background-image: url(image.png);">
+       <h3 style="color:whitesmoke ; width: 300px;margin-top: 0%;
+       margin-left: 10px; font-size: 32px;">𝓒𝓵𝓪𝓼𝓼𝓲𝓬 𝓞𝓻𝓪𝓷𝓰𝓮 </h3>
+        <button style="margin-top: 260px; margin-left:50px;background-color: transparent; 
+         transition: filter 0.3s ease; border-color: white;
+        height: 50px;width: 200px;border-radius: 50px;">Place order</button>
+    </div>
+    <div class="card" style=" background-image: url(image1.png);">
+        <h3 style="color:whitesmoke ; width: 350px;margin-top: 0%;
+        margin-left: 5px; font-size: 32px;">𝒞𝒾𝓉𝓇𝓊𝓈 𝒦𝒾𝒸𝓀𝓈𝓉𝒶𝓇𝓉</h3>
+         <button style="margin-top: 260px; margin-left:50px;background-color: transparent; 
+          transition: filter 0.3s ease; border-color: white;
+         height: 50px;width: 200px;border-radius: 50px;">Place order</button>
+    </div>
+    <div class="card" style=" background-image: url(image2.png);">
+        <h3 style="color:whitesmoke ; width: 300px;margin-top: 0%;
+        margin-left: 50px; font-size: 32px;">𝒪𝒶𝓈𝒾𝓈 𝐵𝓁𝑒𝓃𝒹 </h3>
+         <button style="margin-top: 260px; margin-left:50px;background-color: transparent; 
+          transition: filter 0.3s ease; border-color: white;
+         height: 50px;width: 200px;border-radius: 50px;">Place order</button>
+    </div>
+</div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
